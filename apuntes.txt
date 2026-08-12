@@ -1,0 +1,8 @@
+Llaves primarias y foraneas; tablas primarias y foraneas
+
+TABLA PRIMARIA (Clientes)          TABLA FORÁNEA (Pedidos)
+┌─────────────────┐                ┌──────────────────────────┐
+│ id_cliente (PK) │◄───────────────│ id_cliente (FK)          │
+│ nombre          │                │ id_pedido (PK)           │
+│ email           │                │ fecha                    │
+└─────────────────┘                └──────────────────────────┘
